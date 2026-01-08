@@ -1,0 +1,178 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\infra\\Desktop\\Mateus_WebApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{44A755DF-29B6-4CAC-B0E8-68445D8C20E9}|Mateus_WebApi\\Mateus_WebApi.csproj|c:\\users\\infra\\desktop\\mateus_webapi\\mateus_webapi\\controllers\\alunocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44A755DF-29B6-4CAC-B0E8-68445D8C20E9}|Mateus_WebApi\\Mateus_WebApi.csproj|solutionrelative:mateus_webapi\\controllers\\alunocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44A755DF-29B6-4CAC-B0E8-68445D8C20E9}|Mateus_WebApi\\Mateus_WebApi.csproj|c:\\users\\infra\\desktop\\mateus_webapi\\mateus_webapi\\datacontext\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44A755DF-29B6-4CAC-B0E8-68445D8C20E9}|Mateus_WebApi\\Mateus_WebApi.csproj|solutionrelative:mateus_webapi\\datacontext\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44A755DF-29B6-4CAC-B0E8-68445D8C20E9}|Mateus_WebApi\\Mateus_WebApi.csproj|c:\\users\\infra\\desktop\\mateus_webapi\\mateus_webapi\\service\\alunoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44A755DF-29B6-4CAC-B0E8-68445D8C20E9}|Mateus_WebApi\\Mateus_WebApi.csproj|solutionrelative:mateus_webapi\\service\\alunoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44A755DF-29B6-4CAC-B0E8-68445D8C20E9}|Mateus_WebApi\\Mateus_WebApi.csproj|c:\\users\\infra\\desktop\\mateus_webapi\\mateus_webapi\\enums\\turnoenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44A755DF-29B6-4CAC-B0E8-68445D8C20E9}|Mateus_WebApi\\Mateus_WebApi.csproj|solutionrelative:mateus_webapi\\enums\\turnoenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44A755DF-29B6-4CAC-B0E8-68445D8C20E9}|Mateus_WebApi\\Mateus_WebApi.csproj|c:\\users\\infra\\desktop\\mateus_webapi\\mateus_webapi\\enums\\cursoenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44A755DF-29B6-4CAC-B0E8-68445D8C20E9}|Mateus_WebApi\\Mateus_WebApi.csproj|solutionrelative:mateus_webapi\\enums\\cursoenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44A755DF-29B6-4CAC-B0E8-68445D8C20E9}|Mateus_WebApi\\Mateus_WebApi.csproj|c:\\users\\infra\\desktop\\mateus_webapi\\mateus_webapi\\models\\alunomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44A755DF-29B6-4CAC-B0E8-68445D8C20E9}|Mateus_WebApi\\Mateus_WebApi.csproj|solutionrelative:mateus_webapi\\models\\alunomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44A755DF-29B6-4CAC-B0E8-68445D8C20E9}|Mateus_WebApi\\Mateus_WebApi.csproj|c:\\users\\infra\\desktop\\mateus_webapi\\mateus_webapi\\service\\ialunointerface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44A755DF-29B6-4CAC-B0E8-68445D8C20E9}|Mateus_WebApi\\Mateus_WebApi.csproj|solutionrelative:mateus_webapi\\service\\ialunointerface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44A755DF-29B6-4CAC-B0E8-68445D8C20E9}|Mateus_WebApi\\Mateus_WebApi.csproj|c:\\users\\infra\\desktop\\mateus_webapi\\mateus_webapi\\models\\serviceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44A755DF-29B6-4CAC-B0E8-68445D8C20E9}|Mateus_WebApi\\Mateus_WebApi.csproj|solutionrelative:mateus_webapi\\models\\serviceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44A755DF-29B6-4CAC-B0E8-68445D8C20E9}|Mateus_WebApi\\Mateus_WebApi.csproj|c:\\users\\infra\\desktop\\mateus_webapi\\mateus_webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44A755DF-29B6-4CAC-B0E8-68445D8C20E9}|Mateus_WebApi\\Mateus_WebApi.csproj|solutionrelative:mateus_webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AlunoController.cs",
+              "DocumentMoniker": "C:\\Users\\infra\\Desktop\\Mateus_WebApi\\Mateus_WebApi\\Controllers\\AlunoController.cs",
+              "RelativeDocumentMoniker": "Mateus_WebApi\\Controllers\\AlunoController.cs",
+              "ToolTip": "C:\\Users\\infra\\Desktop\\Mateus_WebApi\\Mateus_WebApi\\Controllers\\AlunoController.cs",
+              "RelativeToolTip": "Mateus_WebApi\\Controllers\\AlunoController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAMwC8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T14:20:13.036Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TurnoEnum.cs",
+              "DocumentMoniker": "C:\\Users\\infra\\Desktop\\Mateus_WebApi\\Mateus_WebApi\\Enums\\TurnoEnum.cs",
+              "RelativeDocumentMoniker": "Mateus_WebApi\\Enums\\TurnoEnum.cs",
+              "ToolTip": "C:\\Users\\infra\\Desktop\\Mateus_WebApi\\Mateus_WebApi\\Enums\\TurnoEnum.cs",
+              "RelativeToolTip": "Mateus_WebApi\\Enums\\TurnoEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T15:28:52.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CursoEnum.cs",
+              "DocumentMoniker": "C:\\Users\\infra\\Desktop\\Mateus_WebApi\\Mateus_WebApi\\Enums\\CursoEnum.cs",
+              "RelativeDocumentMoniker": "Mateus_WebApi\\Enums\\CursoEnum.cs",
+              "ToolTip": "C:\\Users\\infra\\Desktop\\Mateus_WebApi\\Mateus_WebApi\\Enums\\CursoEnum.cs",
+              "RelativeToolTip": "Mateus_WebApi\\Enums\\CursoEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T15:28:36.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\infra\\Desktop\\Mateus_WebApi\\Mateus_WebApi\\DataContext\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Mateus_WebApi\\DataContext\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\infra\\Desktop\\Mateus_WebApi\\Mateus_WebApi\\DataContext\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Mateus_WebApi\\DataContext\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T14:33:01.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ServiceResponse.cs",
+              "DocumentMoniker": "C:\\Users\\infra\\Desktop\\Mateus_WebApi\\Mateus_WebApi\\Models\\ServiceResponse.cs",
+              "RelativeDocumentMoniker": "Mateus_WebApi\\Models\\ServiceResponse.cs",
+              "ToolTip": "C:\\Users\\infra\\Desktop\\Mateus_WebApi\\Mateus_WebApi\\Models\\ServiceResponse.cs",
+              "RelativeToolTip": "Mateus_WebApi\\Models\\ServiceResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T14:31:17.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AlunoModel.cs",
+              "DocumentMoniker": "C:\\Users\\infra\\Desktop\\Mateus_WebApi\\Mateus_WebApi\\Models\\AlunoModel.cs",
+              "RelativeDocumentMoniker": "Mateus_WebApi\\Models\\AlunoModel.cs",
+              "ToolTip": "C:\\Users\\infra\\Desktop\\Mateus_WebApi\\Mateus_WebApi\\Models\\AlunoModel.cs",
+              "RelativeToolTip": "Mateus_WebApi\\Models\\AlunoModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T14:29:23.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AlunoService.cs",
+              "DocumentMoniker": "C:\\Users\\infra\\Desktop\\Mateus_WebApi\\Mateus_WebApi\\Service\\AlunoService.cs",
+              "RelativeDocumentMoniker": "Mateus_WebApi\\Service\\AlunoService.cs",
+              "ToolTip": "C:\\Users\\infra\\Desktop\\Mateus_WebApi\\Mateus_WebApi\\Service\\AlunoService.cs",
+              "RelativeToolTip": "Mateus_WebApi\\Service\\AlunoService.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAA1wIEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T14:22:52.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\infra\\Desktop\\Mateus_WebApi\\Mateus_WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "Mateus_WebApi\\Program.cs",
+              "ToolTip": "C:\\Users\\infra\\Desktop\\Mateus_WebApi\\Mateus_WebApi\\Program.cs",
+              "RelativeToolTip": "Mateus_WebApi\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T14:37:42.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IAlunoInterface.cs",
+              "DocumentMoniker": "C:\\Users\\infra\\Desktop\\Mateus_WebApi\\Mateus_WebApi\\Service\\IAlunoInterface.cs",
+              "RelativeDocumentMoniker": "Mateus_WebApi\\Service\\IAlunoInterface.cs",
+              "ToolTip": "C:\\Users\\infra\\Desktop\\Mateus_WebApi\\Mateus_WebApi\\Service\\IAlunoInterface.cs",
+              "RelativeToolTip": "Mateus_WebApi\\Service\\IAlunoInterface.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADgvwkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T14:23:16.228Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

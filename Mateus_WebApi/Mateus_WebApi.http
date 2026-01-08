@@ -1,0 +1,6 @@
+@Mateus_WebApi_HostAddress = http://localhost:5161
+
+GET {{Mateus_WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
